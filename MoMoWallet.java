@@ -1,4 +1,4 @@
-// Name: Bawa Damian Ayinbila | Student ID: 22449896 | Question: Q1 (Encapsulation)
+// Name: George Tawiah | Student ID: 22455745 | Question: Q1 (Encapsulation)
 public class MoMoWallet {
     private String ownerName;
     private final String phoneNumber;
