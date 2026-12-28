@@ -1,4 +1,4 @@
-// Name: Bawa Damian Ayinbila | Student ID: 22449896 | Question: Q2 (Inheritance)
+// Name: George Tawiah | Student ID: 22455745 | Question: Q2 (Inheritance)
 public class Vehicle {
     private final String registrationNumber;
     private final int capacity;
