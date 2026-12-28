@@ -1,4 +1,4 @@
-// Name: Bawa Damian Ayinbila | Student ID: 22449896 | Question: Q4 (Abstraction)
+// Name: George Tawiah | Student ID: 22455745 | Question: Q4 (Abstraction)
 public abstract class Notification {
     private final String recipient;
     private final String message;

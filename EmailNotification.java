@@ -1,4 +1,4 @@
-// Name: Bawa Damian Ayinbila | Student ID: 22449896 | Question: Q4 (Abstraction)
+// Name: George Tawiah | Student ID: 22455745 | Question: Q4 (Abstraction)
 public class EmailNotification extends Notification implements Schedulable {
     public EmailNotification(String recipient, String message) {
         super(recipient, message);
