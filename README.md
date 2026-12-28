@@ -1,15 +1,15 @@
 # DCIT 201 Assignment 1: Object-Oriented Programming Principles in Java
 
 **Full name:** Bawa Damian Ayinbila  
-**Student ID:** 22449896  
-**Public repository:** https://github.com/<your-github-username>/dcit201-assignment1-java-22449896
+**Student ID:** 22455745  
+**Public repository:** https://github.com/<your-github-username>/dcit201-assignment1-java-22455745
 
 > Before submission: replace `<your-github-username>` in the repository link with your actual GitHub username after creating and pushing the public repository.
 
 ## Folder structure
 
 ```text
-dcit201-assignment1-java-22449896/
+dcit201-assignment1-java-22455745/
 ├── .gitignore
 ├── README.md
 ├── q1-encapsulation/
