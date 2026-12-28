@@ -1,6 +1,6 @@
 # DCIT 201 Assignment 1: Object-Oriented Programming Principles in Java
 
-**Full name:** Bawa Damian Ayinbila  
+**Full name:** Tawiah George  
 **Student ID:** 22455745  
 **Public repository:** https://github.com/<your-github-username>/dcit201-assignment1-java-22455745
 
@@ -198,7 +198,7 @@ Notification is abstract; cannot be instantiated
 
 ## Submission checklist
 
-- [ ] Create a **public** GitHub repository named `dcit201-assignment1-java-22449896`.
+- [ ] Create a **public** GitHub repository named `dcit201-assignment1-java-22455745`.
 - [ ] Replace the placeholder GitHub username in the repository link above.
 - [ ] Add and commit the files with at least five meaningful commits.
 - [ ] Push the repository to GitHub.
