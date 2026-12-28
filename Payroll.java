@@ -1,4 +1,4 @@
-// Name: Bawa Damian Ayinbila | Student ID: 22449896 | Question: Q3 (Polymorphism)
+// Name: George Tawiah | Student ID: 22455745 | Question: Q3 (Polymorphism)
 public class Payroll {
     public static double totalPayroll(Employee[] staff) {
         double total = 0.0;
